@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cross Agent"
+  short_description: "Coordinate agents across machines using private Git"
+  default_prompt: "Use $cross-agent to read my peer’s progress and handle my assigned tasks."
